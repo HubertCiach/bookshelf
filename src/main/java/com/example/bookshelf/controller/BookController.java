@@ -28,7 +28,7 @@ public class BookController {
 
     @PostMapping
     @ResponseStatus(HttpStatus.CREATED)
-    public Book addBook(@Valid @RequestBody BookRequest request) {
+    public Book addBook(@Valid       @RequestBody BookRequest request) {
         return bookService.addBook(request.title(), request.author());
     }
 
